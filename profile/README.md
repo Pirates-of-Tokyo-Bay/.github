@@ -23,7 +23,7 @@ than 250 communities nationwide.
 Because some of what we make is text and data, and text and data belong in
 version control.
 
-- **[style-guide](https://github.com/Pirates-of-Tokyo-Bay/style-guide)** — our
+- **[brand](https://github.com/Pirates-of-Tokyo-Bay/brand)** — our
   brand facts, press kit, site schema, and 147 improv formats with real play
   counts from 15 years of shows.
 
@@ -40,7 +40,7 @@ turns away the people who would have had the best night. Say **"English and
 Japanese improv comedy"** or「日本語と英語で楽しめる即興コメディ」instead.
 
 Full reasoning and the rest of the rules:
-**[brand.json](https://github.com/Pirates-of-Tokyo-Bay/style-guide/blob/master/brand.json)**
+**[brand.json](https://github.com/Pirates-of-Tokyo-Bay/brand/blob/master/brand.json)**
 
 ## Find us
 
