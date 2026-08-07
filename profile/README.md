@@ -15,7 +15,7 @@
 
 ---
 
-🏆 **Peatix Community Award 2026** — Creative Arts Community, selected from more
+🏆 **Peatix Community Award 2026**: Creative Arts Community, selected from more
 than 250 communities nationwide.
 
 ## Why a comedy group has a GitHub
