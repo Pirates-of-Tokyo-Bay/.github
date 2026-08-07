@@ -23,7 +23,7 @@ than 250 communities nationwide.
 Because some of what we make is text and data, and text and data belong in
 version control.
 
-- **[brand](https://github.com/Pirates-of-Tokyo-Bay/brand)** — our
+- **[brand](https://github.com/Pirates-of-Tokyo-Bay/brand)**: our
   brand facts, press kit, site schema, and 147 improv formats with real play
   counts from 15 years of shows.
 
