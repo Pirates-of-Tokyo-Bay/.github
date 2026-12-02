@@ -25,7 +25,7 @@ version control.
 
 - **[brand](https://github.com/Pirates-of-Tokyo-Bay/brand)**: our
   brand facts, press kit, site schema, and 147 improv formats with real play
-  counts from 15 years of shows.
+  counts from our shows since 2010.
 
 Take any of it. The press kit and the logos are there to be used. The format
 library and the cast handbook are published for other improv groups, especially
